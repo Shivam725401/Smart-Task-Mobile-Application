@@ -1,0 +1,47 @@
+name: smart_task_planner
+description: Smart Task & Study Planner Mobile Application
+publish_to: 'none' # Prevents publishing to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  intl: ^0.19.0
+
+  # UI & Charts
+  fl_chart: ^0.66.2
+
+  # Local storage
+  shared_preferences: ^2.2.2
+
+  # Notifications
+  flutter_local_notifications: ^17.2.4
+  timezone: ^0.9.4
+
+  # Icons
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^3.0.2
+
+  # App icon generator
+  flutter_launcher_icons: ^0.13.1
+
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: assets/icon/app_icon.png
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/icon/
